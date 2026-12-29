@@ -1,6 +1,6 @@
 # Starting Equipment Adjustments
 
-A small Baldur's Gate 3 mod that tidies up the starting gear of classes and companions. It gives them better-matching outfits and a few more suitable weapons and supplies, while staying close to the original power level.
+A small Baldur's Gate 3 mod that changes the starting gear of classes and companions. It makes some adjustments to starting weapons and outfits a couple of classes also start with additional supplies.
 
 It also stops the tutorial from taking one of your starting weapons.
 
