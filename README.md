@@ -6,28 +6,7 @@ It also stops the tutorial from taking one of your starting weapons.
 
 ## What it does
 
-### Classes
-
-| Class | Changes |
-|---|---|
-| Bard | Curled-Toe Boots |
-| Cleric | Morningstar instead of a mace |
-| Fighter | Light crossbow instead of a shortbow; metal boots and matching gauntlets |
-| Paladin (all oaths) | Studded Shield instead of the Wooden Shield; Plain Boots |
-| Ranger | Longbow instead of a shortbow; Plain Boots, leather gloves, an Arrow of Fire and an Arrow of Acid |
-| Rogue | 3 Thieves' Tools, 3 Grease Bottles and a Trap Disarm Toolkit |
-| Sorcerer and Wizard | New boots |
-| Warlock | Plain Boots |
-
-### Companions
-
-| Companion | Changes |
-|---|---|
-| Astarion | New boots |
-| Gale | New boots |
-| Jaheira | A second Sylvan Scimitar instead of the Scimitar +1 |
-| Lae'zel | Unenchanted Githyanki longsword and heavy crossbow, and Githyanki Bracers |
-| Wyll | Plain Boots |
+Every change is listed in the [changelog](#changelog).
 
 Most of the new clothing is only a change of look. The Fighter's gauntlets and Lae'zel's bracers also give +1 to Strength Saving Throws, and the Fighter's boots give +1 to Athletics, the same as the game's own versions.
 
@@ -61,6 +40,50 @@ The mod was made in Larian's official Baldur's Gate 3 Toolkit. It has three main
   ```
 
 The project also includes a Toolkit test level with one of each class and companion, for checking their gear side by side.
+
+## Changelog
+
+### 1.0.0 (29 December 2026)
+
+First release. All changes are compared with the unmodded game.
+
+**Classes**
+
+| Class | Before | After |
+|---|---|---|
+| Bard | Leather Boots | Curled-Toe Boots |
+| Cleric | Mace | Morningstar |
+| Fighter | Leather Boots | Metallic Boots |
+| | Shortbow | Light Crossbow |
+| | No gloves | Metallic Gloves, dyed to match the armour |
+| Paladin (all oaths) | Leather Boots | Plain Boots |
+| | Wooden Shield | Studded Shield |
+| Ranger | Leather Boots | Plain Boots |
+| | Shortbow | Longbow |
+| | No gloves | Leather Gloves |
+| | No special arrows | 1 Arrow of Fire and 1 Arrow of Acid |
+| Rogue | 1 Thieves' Tools | 3 Thieves' Tools |
+| | 2 Grease Bottles | 3 Grease Bottles |
+| | No Trap Disarm Toolkit | 1 Trap Disarm Toolkit |
+| Sorcerer (all subclasses) | Simple Boots | Simple Boots with the Mystra's Grace look |
+| Warlock | Simple Boots | Plain Boots |
+| Wizard | Simple Boots | Simple Boots with the Mystra's Grace look |
+
+**Companions**
+
+| Companion | Before | After |
+|---|---|---|
+| Astarion | Leather Boots | Leather Boots with a new look and dye |
+| Gale | Simple Boots | Simple Boots with the Mystra's Grace look |
+| Jaheira | Scimitar +1 and Sylvan Scimitar | 2 Sylvan Scimitars |
+| Lae'zel | Longsword | Githyanki Longsword (unenchanted) |
+| | Shortbow | Githyanki Crossbow (unenchanted heavy crossbow) |
+| | No gloves | Githyanki Bracers |
+| Wyll | Leather Boots | Plain Boots |
+
+**Tutorial**
+
+- The tutorial no longer moves one of your equipped starting weapons to a dead thrall.
 
 ## Licence
 
