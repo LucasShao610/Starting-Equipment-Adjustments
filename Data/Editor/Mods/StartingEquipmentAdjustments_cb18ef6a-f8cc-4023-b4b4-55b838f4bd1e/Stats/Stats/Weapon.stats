@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<stats stat_object_definition_id="a1fa1d2f-c335-4902-898c-4228c3c07d52">
+  <stat_objects>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="7cb9c117-5402-4edb-a0c0-a276abbc70bb" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Githyanki_Longsword" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c8a58aa6-155c-4bc3-b90e-02ba8aaecd78" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="907a794b-b089-406b-880d-6f2df2bb3f13" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="09d618a9-0a28-4431-938e-7bbf6cc66766" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Githyanki_Crossbow" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="7e762844-5e9e-4653-8006-107b77f5d0f3" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="b674ea52-2b6f-4977-b6d5-98810304a98b" />
+      </fields>
+    </stat_object>
+  </stat_objects>
+</stats>

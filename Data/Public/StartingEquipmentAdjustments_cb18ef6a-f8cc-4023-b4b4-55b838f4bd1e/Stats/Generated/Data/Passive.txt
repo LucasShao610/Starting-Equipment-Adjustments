@@ -1,0 +1,14 @@
+new entry "SEA_Metallic_Gloves_StrongGrip_Passive"
+type "PassiveData"
+data "DisplayName" "h78ecf411g7760g46b8ga4b6g360876ba64ee;1"
+data "Description" "h2f5aa03fg3605g4f44gbdabg164c0b5b0642;1"
+data "DescriptionParams" "1"
+data "Boosts" "RollBonus(SavingThrow, 1, Strength)"
+
+new entry "SEA_Githyanki_Bracers_StrongGrip_Passive"
+type "PassiveData"
+data "DisplayName" "h0a578241g47edg481bgb94ag668eee9c7771;1"
+data "Description" "he2eb90a6g97bdg49c0gad1fg2ace6e93d1a1;1"
+data "DescriptionParams" "1"
+data "Boosts" "RollBonus(SavingThrow, 1, Strength)"
+

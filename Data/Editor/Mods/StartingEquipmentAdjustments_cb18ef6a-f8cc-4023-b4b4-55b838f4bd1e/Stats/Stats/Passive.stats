@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<stats stat_object_definition_id="3e76b74c-a5ae-4268-944a-aa9c31e2185e">
+  <stat_objects>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="bfc11a8d-c6e2-4939-8d6d-2ad31c52e840" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Metallic_Gloves_StrongGrip_Passive" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h78ecf411g7760g46b8ga4b6g360876ba64ee" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="h2f5aa03fg3605g4f44gbdabg164c0b5b0642" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(SavingThrow, 1, Strength)" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d1103021-0a90-4b75-a19c-6c4f4ef1f74c" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Githyanki_Bracers_StrongGrip_Passive" />
+        <field name="DisplayName" type="TranslatedStringTableFieldDefinition" handle="h0a578241g47edg481bgb94ag668eee9c7771" version="1" />
+        <field name="Description" type="TranslatedStringTableFieldDefinition" handle="he2eb90a6g97bdg49c0gad1fg2ace6e93d1a1" version="1" />
+        <field name="DescriptionParams" type="StringTableFieldDefinition" value="1" />
+        <field name="Boosts" type="StringTableFieldDefinition" value="RollBonus(SavingThrow, 1, Strength)" />
+      </fields>
+    </stat_object>
+  </stat_objects>
+</stats>

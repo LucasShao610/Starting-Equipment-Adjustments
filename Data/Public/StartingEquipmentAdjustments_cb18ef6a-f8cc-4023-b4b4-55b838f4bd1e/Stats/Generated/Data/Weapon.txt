@@ -1,0 +1,10 @@
+new entry "SEA_Githyanki_Longsword"
+type "Weapon"
+using "WPN_Longsword"
+data "RootTemplate" "907a794b-b089-406b-880d-6f2df2bb3f13"
+
+new entry "SEA_Githyanki_Crossbow"
+type "Weapon"
+using "WPN_HeavyCrossbow"
+data "RootTemplate" "b674ea52-2b6f-4977-b6d5-98810304a98b"
+

@@ -1,0 +1,15 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+// Starting Equipment Adjustments: the base game's TUT_Start moves one starting weapon per player onto a dead thrall.
+// It needs this entry to know which thrall to use, so removing the entry lets every player keep their weapons.
+IF
+DB_TUT_Start_CurrentDeadThrall(_Thrall, _Index)
+THEN
+NOT DB_TUT_Start_CurrentDeadThrall(_Thrall, _Index);
+
+EXITSECTION
+
+ENDEXITSECTION

@@ -1,0 +1,39 @@
+new entry "SEA_Metallic_Boots"
+type "Armor"
+using "ARM_Boots_Metal"
+data "RootTemplate" "e3d70237-c1da-4195-b486-d17e69e45174"
+
+new entry "SEA_Simple_Boots"
+type "Armor"
+using "ARM_Shoes"
+data "RootTemplate" "2be6a295-3c0e-46b0-9fc7-b4a5d97457e2"
+
+new entry "SEA_Metallic_Gloves"
+type "Armor"
+using "ARM_Gloves_Metal"
+data "RootTemplate" "e3f10561-8ce4-4180-ab53-c5ba77ffadbc"
+data "Boosts" ""
+data "PassivesOnEquip" "SEA_Metallic_Gloves_StrongGrip_Passive"
+
+new entry "SEA_Githyanki_Bracers"
+type "Armor"
+using "ARM_Gloves_Metal_Githyanki"
+data "RootTemplate" "30b19abd-fc49-4826-811f-9c4c556ae6f0"
+data "Boosts" ""
+data "PassivesOnEquip" "SEA_Githyanki_Bracers_StrongGrip_Passive"
+
+new entry "SEA_Leather_Boots"
+type "Armor"
+using "ARM_Boots_Leather"
+data "RootTemplate" "867dd656-ea8d-4056-82a8-d701fe78091e"
+
+new entry "SEA_Leather_Gloves"
+type "Armor"
+using "ARM_Gloves_Leather"
+data "RootTemplate" "1dc6610c-0dbf-4b5a-b671-2af3a7c80a8e"
+
+new entry "SEA_Curled_Toe_Boots"
+type "Armor"
+using "ARM_Shoes"
+data "RootTemplate" "8fd04a54-b0bf-4c59-9c46-10f2ce9bd142"
+

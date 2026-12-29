@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<stats stat_object_definition_id="239de60a-29b5-4010-bf7d-f6169d4ddd8a">
+  <stat_objects>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3c4fc77b-de18-4b9c-b0cc-f7b268afc4bb" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Metallic_Boots" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="0f7bcb8a-b652-46da-ab4c-6cda2bb2a637" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="e3d70237-c1da-4195-b486-d17e69e45174" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="65f63ec5-48ec-431f-b2e8-bfbcc2f53cd7" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Simple_Boots" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c23f965d-cea3-4d5a-9224-726d59734e43" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="2be6a295-3c0e-46b0-9fc7-b4a5d97457e2" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="1c756b73-9d3f-460e-8829-8c9968cbbf83" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Metallic_Gloves" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="9595f6a0-f229-4869-ad3c-1ec7763733da" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="e3f10561-8ce4-4180-ab53-c5ba77ffadbc" />
+        <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="SEA_Metallic_Gloves_StrongGrip_Passive" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="ede3bc1d-1884-4b51-b8ba-5eb626a097d1" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Githyanki_Bracers" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="3dc0a3ae-868a-4585-a7ce-5191ec5055f3" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="30b19abd-fc49-4826-811f-9c4c556ae6f0" />
+        <field name="Boosts" type="StringTableFieldDefinition" clear_inherited_value="true" value="" />
+        <field name="PassivesOnEquip" type="StringTableFieldDefinition" value="SEA_Githyanki_Bracers_StrongGrip_Passive" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="d21b5605-f928-48f0-80a1-b5ca9411e424" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Leather_Boots" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c6d249ce-32d3-4c33-941c-298d686bb1f1" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="867dd656-ea8d-4056-82a8-d701fe78091e" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="070b16dd-747f-4bcd-91f1-8a0d85f2767c" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Leather_Gloves" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="bf036aaa-8c14-4ade-bec1-ff76d89e1d88" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="1dc6610c-0dbf-4b5a-b671-2af3a7c80a8e" />
+      </fields>
+    </stat_object>
+    <stat_object is_substat="false">
+      <fields>
+        <field name="UUID" type="IdTableFieldDefinition" value="3927084f-726b-4e2c-938b-e42a91f36e28" />
+        <field name="Name" type="NameTableFieldDefinition" value="SEA_Curled_Toe_Boots" />
+        <field name="Using" type="BaseClassTableFieldDefinition" value="c23f965d-cea3-4d5a-9224-726d59734e43" />
+        <field name="RootTemplate" type="RootTemplateTableFieldDefinition" value="8fd04a54-b0bf-4c59-9c46-10f2ce9bd142" />
+      </fields>
+    </stat_object>
+  </stat_objects>
+</stats>
