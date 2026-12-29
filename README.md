@@ -12,7 +12,9 @@ Most of the new clothing is only a change of look. The Fighter's gauntlets and L
 
 ### Keeping your starting weapons
 
-In the unmodded game, the tutorial quietly takes one equipped weapon from each player and puts it on a dead thrall. Bards and Rangers lose their melee weapon, and everyone else loses their ranged one. This mod turns that off, so every class keeps both.
+In the unmodded game, a tutorial script (`TUT_Start`) quietly takes one equipped weapon from each player and puts it on a dead thrall. Bards and Rangers lose their melee weapon, and everyone else loses their ranged one.
+
+This mod adds a small script that stops that step, so every class keeps both weapons. The rest of the tutorial script is left alone. See [how it works](#how-it-works) for the code.
 
 ## Installation
 
@@ -81,9 +83,11 @@ First release. All changes are compared with the unmodded game.
 | | No gloves | Githyanki Bracers |
 | Wyll | Leather Boots | Plain Boots |
 
-**Tutorial**
+**Tutorial script**
 
-- The tutorial no longer moves one of your equipped starting weapons to a dead thrall.
+| Before | After |
+|---|---|
+| The game's `TUT_Start` script moves one of each player's equipped weapons to a dead thrall | A new script, `SEA_KeepStartingWeapons`, stops this, so players keep all their starting weapons |
 
 ## Licence
 
